@@ -1,0 +1,6 @@
+{
+  "name": "OnCall Pro",
+  "description": "The ultimate shift and financial management tool for medical professionals. Track shifts, estimate earnings, and manage your work-life balance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
